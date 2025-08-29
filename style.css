@@ -1,0 +1,128 @@
+body {
+    background-color: #F9CFE2;
+}
+
+header {
+    background-color: #88003e;
+    width: 100%;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+header img {
+    border-radius: 75px;
+    padding: 20px;
+}
+
+header h1 {
+    color: white;
+    font-size: 96px;
+    text-align: center;
+    text-decoration: ;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    justify-content: space-around;
+}
+
+nav {
+    background-color: #88003e;
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-left: 10px;
+    width: 100%;
+    color: white;
+    font-size: 54px;
+    border-left: 40px double #EB80B1;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #EB80B1;
+    border: 1px, solid, #EB80B1;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 20px;
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+}
+
+nav div {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+main {
+    text-align: center;
+}
+
+main h1 {
+    color: #88003E;
+    font-size: 96px; 
+    text-align: center;
+}
+
+main p {
+    font-size: 36px;
+    text-align: center;
+}
+
+main a {
+    text-align: center;
+    border: 1px solid #EB80B1;
+    border-radius: 20px;
+    background-color: #EB80B1;
+    padding: 10px;
+    margin: 20px;
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+}
+
+ol {
+    font-size: 36px;
+    text-align: center;  
+    margin: 40px;
+}
+
+main img {
+    display: block;
+    justify-content: center;
+    margin-top: 117px;
+    margin-bottom: 117px;
+    margin-right: auto;
+    margin-left: auto;
+    width: 800px;
+    height: auto;
+    border: 20px solid #88003E;
+}
+
+.black_h1 {
+    color: black;
+}
+
+footer{
+    background-color: #88003E;
+    width: 100%;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+    color: white;
+}
+
+footer h1 {
+    font-size: 96px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 64px;
+    text-align: right;
+}
